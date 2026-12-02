@@ -1,6 +1,6 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "items": [
     {
       "id": "fami-68244",
@@ -2439,6 +2439,18 @@
       "source": "ファミ通"
     },
     {
+      "id": "fami-72787",
+      "title": "カムカム ニンジャ パーティー （ニンテンドーeショップ ダウンロード版）",
+      "release_date": "2026-12-10",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "1164円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
       "id": "fami-42342",
       "title": "My Lovely Daughter Reborn",
       "release_date": "2026-12-17",
@@ -2904,6 +2916,18 @@
       "genre": [],
       "price": "5980円[税抜]",
       "image": "https://image.kagali.kgl-systems.io/item/155676/fSbc0GO9?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72489",
+      "title": "本と鍵の季節 （ニンテンドーeショップ ダウンロード版）",
+      "release_date": "2027-01-28",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "2000円[税抜]",
+      "image": "",
       "source": "ファミ通"
     },
     {
