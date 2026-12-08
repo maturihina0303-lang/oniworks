@@ -1,6 +1,6 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "items": [
     {
       "id": "fami-68244",
@@ -780,6 +780,18 @@
       "genre": [],
       "price": "3600円[税抜]",
       "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72230",
+      "title": "レイマン レジェンド リトールド",
+      "release_date": "2026-10-01",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "5100円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/155210/dCDuKV3H?w=200&h=200&func=bound&q=80",
       "source": "ファミ通"
     },
     {
@@ -2079,18 +2091,6 @@
       "source": "ファミ通"
     },
     {
-      "id": "fami-72230",
-      "title": "レイマン レジェンド リトールド",
-      "release_date": "2026-12-03",
-      "platforms": [
-        "Switch2"
-      ],
-      "genre": [],
-      "price": "5100円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155210/dCDuKV3H?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
       "id": "fami-72597",
       "title": "STEP THEATER-ステップシアター （ニンテンドーeショップ ダウンロード版）",
       "release_date": "2026-12-03",
@@ -3279,18 +3279,6 @@
       "source": "ファミ通"
     },
     {
-      "id": "fami-69247",
-      "title": "Tomb Raider: Legacy of Atlantis",
-      "release_date": "2027-02-12",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "7500円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155476/P9qMq?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
       "id": "fami-69248",
       "title": "Tomb Raider: Legacy of Atlantis （ダウンロード版）",
       "release_date": "2027-02-13",
@@ -3447,30 +3435,6 @@
       "source": "ファミ通"
     },
     {
-      "id": "fami-72795",
-      "title": "シャンティ",
-      "release_date": "2027-03-04",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "4500円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/156370/xryJNdHE?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-55170",
-      "title": "北海道連鎖殺人 オホーツクに消ゆ~追憶の流氷・涙のニポポ人形~ BEST PRICE版",
-      "release_date": "2027-03-04",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "4980円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/156371/uvJu3SMy?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
       "id": "fami-72246",
       "title": "GUNDAM ROGUE ORBIT",
       "release_date": "2027-03-05",
@@ -3519,15 +3483,51 @@
       "source": "ファミ通"
     },
     {
-      "id": "fami-72190",
-      "title": "信長の野望 飛翔",
-      "release_date": "2027-03-12",
+      "id": "fami-44343",
+      "title": "地球防衛軍6.2 INVADERS FROM ANOTHER WORLD （PS Store ダウンロード版）",
+      "release_date": "2027-03-18",
       "platforms": [
         "PS5"
       ],
       "genre": [],
-      "price": "10800円[税抜]",
+      "price": "7000円[税抜]",
       "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72226",
+      "title": "悠久幻想曲 2nd Album リバイバル",
+      "release_date": "2027-03-18",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "8800円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/155195/8d?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72612",
+      "title": "薬屋のひとりごと ～偽りの皇弟～",
+      "release_date": "2027-03-18",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "7800円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/155914/ZwicpvL8?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72718",
+      "title": "戦刃アレスタ",
+      "release_date": "2027-03-18",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "6800円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156195/WzF6nUaa?w=200&h=200&func=bound&q=80",
       "source": "ファミ通"
     }
   ]
