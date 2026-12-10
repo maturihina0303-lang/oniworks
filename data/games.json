@@ -1,6 +1,6 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "items": [
     {
       "id": "fami-68244",
@@ -3207,6 +3207,18 @@
       "source": "ファミ通"
     },
     {
+      "id": "fami-55090",
+      "title": "Contraptions Collection",
+      "release_date": "2027-02-04",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "4500円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156383/H0oB?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
       "id": "fami-72180",
       "title": "朧村正怪奇譚",
       "release_date": "2027-02-04",
@@ -3447,6 +3459,30 @@
       "source": "ファミ通"
     },
     {
+      "id": "fami-72795",
+      "title": "シャンティ",
+      "release_date": "2027-03-04",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "4500円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156370/xryJNdHE?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-55170",
+      "title": "北海道連鎖殺人 オホーツクに消ゆ~追憶の流氷・涙のニポポ人形~ BEST PRICE版",
+      "release_date": "2027-03-04",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "4980円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156371/uvJu3SMy?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
       "id": "fami-72246",
       "title": "GUNDAM ROGUE ORBIT",
       "release_date": "2027-03-05",
@@ -3495,6 +3531,18 @@
       "source": "ファミ通"
     },
     {
+      "id": "fami-72190",
+      "title": "信長の野望 飛翔",
+      "release_date": "2027-03-12",
+      "platforms": [
+        "PS5"
+      ],
+      "genre": [],
+      "price": "10800円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
       "id": "fami-44343",
       "title": "地球防衛軍6.2 INVADERS FROM ANOTHER WORLD （PS Store ダウンロード版）",
       "release_date": "2027-03-18",
@@ -3540,6 +3588,18 @@
       "genre": [],
       "price": "6800円[税抜]",
       "image": "https://image.kagali.kgl-systems.io/item/156195/WzF6nUaa?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72796",
+      "title": "負けるな！魔剣道1＆2",
+      "release_date": "2027-03-18",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "7800円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156372/D64MgcX4?w=200&h=200&func=bound&q=80",
       "source": "ファミ通"
     }
   ]
