@@ -1,19 +1,7 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "items": [
-    {
-      "id": "fami-72680",
-      "title": "Moonlighter 2： The Endless Vault （ダウンロード版）",
-      "release_date": "2026-09-02",
-      "platforms": [
-        "XSX"
-      ],
-      "genre": [],
-      "price": "3091円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
     {
       "id": "fami-56663",
       "title": "はしれへべれけEX",
@@ -3183,6 +3171,18 @@
       "source": "ファミ通"
     },
     {
+      "id": "fami-72810",
+      "title": "仁王3 Complete Edition （ダウンロード版）",
+      "release_date": "2027-01-28",
+      "platforms": [
+        "XSX"
+      ],
+      "genre": [],
+      "price": "7800円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
       "id": "fami-69505",
       "title": "トロピコ 7 （Steam版）",
       "release_date": "2027-01-29",
@@ -3192,6 +3192,18 @@
       "genre": [],
       "price": "8164円[税抜]",
       "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-55090",
+      "title": "Contraptions Collection",
+      "release_date": "2027-02-04",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "4500円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156383/H0oB?w=200&h=200&func=bound&q=80",
       "source": "ファミ通"
     },
     {
@@ -3228,6 +3240,18 @@
       "genre": [],
       "price": "6800円[税抜]",
       "image": "https://image.kagali.kgl-systems.io/item/155840/J?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72802",
+      "title": "レイサラ：サミットキングダム",
+      "release_date": "2027-02-04",
+      "platforms": [
+        "PS5"
+      ],
+      "genre": [],
+      "price": "5200円[税抜]",
+      "image": "",
       "source": "ファミ通"
     },
     {
@@ -3387,6 +3411,18 @@
       "source": "ファミ通"
     },
     {
+      "id": "fami-72565",
+      "title": "星のカービィ ワールドビヨンド",
+      "release_date": "2027-03-04",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "9073円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/155814/Agw6UnKY?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
       "id": "fami-72590",
       "title": "ETERNAL ANIMA（エターナルアニマ）",
       "release_date": "2027-03-04",
@@ -3528,6 +3564,18 @@
       "genre": [],
       "price": "7000円[税抜]",
       "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-61151",
+      "title": "The Duskbloods",
+      "release_date": "2027-03-18",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "8200円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/146940/tWWw?w=200&h=200&func=bound&q=80",
       "source": "ファミ通"
     },
     {
