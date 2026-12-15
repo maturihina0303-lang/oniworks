@@ -1,6 +1,6 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "items": [
     {
       "id": "fami-60000",
@@ -3504,6 +3504,42 @@
       "genre": [],
       "price": "7800円[税抜]",
       "image": "https://image.kagali.kgl-systems.io/item/156372/D64MgcX4?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72314",
+      "title": "センチメンタルグラフティリメイク",
+      "release_date": "2027-03-25",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "8980円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72747",
+      "title": "ガールズ＆パンツァー オールスター・タンク・カーニバル",
+      "release_date": "2027-03-25",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "6345円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156288/LXQpIFt8?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72782",
+      "title": "ウイニングポスト ドリームス",
+      "release_date": "2027-03-25",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "10800円[税抜]",
+      "image": "",
       "source": "ファミ通"
     }
   ]
