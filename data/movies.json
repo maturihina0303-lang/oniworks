@@ -1,6 +1,6 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "items": [
     {
       "id": "tmdb-1381071",
@@ -14,7 +14,7 @@
       ],
       "overview": "第96回アカデミー賞でアジア映画として初の視覚効果賞を受賞するなど、世界的に大きな話題を集めた「ゴジラ－1.0」の続編。山崎貴が引き続き監督・脚本・VFXを担い、前作から2年後の世界を舞台に、再び姿を現したゴジラとの新たな戦いを描き出す。  戦争によって「無（ゼロ）」となった日本を、ゴジラが「負（マイナス）」に叩き落としてから2年。もがき苦しみながらも復興を遂げ、ようやく取り戻したはずの日常に、再びゴジラが襲いかかる。人々はこの戦いを終わらせるべく、総力を結集して新たな作戦に乗り出す。  キャストは、前作でゴジラと壮絶な死闘を繰り広げた主人公・敷島浩一役の神木隆之介、ゴジラに襲われながらも奇跡的に一命をとりとめたヒロイン・敷島典子役の浜辺美波をはじめ、山田裕貴、佐々木蔵之介、安藤サクラ、吉岡秀隆ら前作の顔ぶれが再集結。さらに新たなメンバーとして、気象台から大型災害対策事務局に出向した天才気象予報官・青山真琴役で長澤まさみ、戦争で心に深い傷を負った生物学者・村上寛治役で田中泯、医師・緒方役で國村隼が出演。",
       "poster": "https://image.tmdb.org/t/p/w500/jAnvCNteeMqvgG3moyBF20fIdn1.jpg",
-      "popularity": 42.5,
+      "popularity": 41.0,
       "source": "TMDB"
     },
     {
@@ -28,7 +28,7 @@
       ],
       "overview": "ジョニー・デップ主演によるチャールズ・ディケンズの名作を実写化したゴシックファンタジー。冷徹で金銭至上主義のエベネーザ・スクルージが、クリスマスイブの夜に現れた3人のゴーストとともに過去・現在・未来を旅し、自らの人生を見つめ直す物語。",
       "poster": "https://image.tmdb.org/t/p/w500/zy5CBj2ZHOqPWCW124oE4a74dZE.jpg",
-      "popularity": 38.3,
+      "popularity": 37.5,
       "source": "TMDB"
     },
     {
@@ -43,7 +43,7 @@
       ],
       "overview": "生まれながらに大富豪一族から追放され、貧しい生活を余儀なくされたベケット・レッドフェロー。280億ドルの遺産と「ふさわしい人生」を取り戻すため、相続に立ちはだかる親族たちを巧妙な「事故」に見せかけ抹殺していく。母親仕込みの知性を武器に暗躍するベケットだったが、ジュリアの登場で完璧な計画は狂い始め……。",
       "poster": "https://image.tmdb.org/t/p/w500/adIG9Tsf9FkUkJ1euYjtktSMOyT.jpg",
-      "popularity": 11.6,
+      "popularity": 10.6,
       "source": "TMDB"
     },
     {
@@ -58,7 +58,20 @@
       ],
       "overview": "1984年のカルト映画『悪魔の毒々モンスター』をリブートしたホラーコメディ。清掃員ウィンストンが有毒廃棄物で変貌し、街のヒーローとして悪徳企業に立ち向かう。",
       "poster": "https://image.tmdb.org/t/p/w500/cCWojb6N9UcTzNVtS4bOM3vQ30x.jpg",
-      "popularity": 5.6,
+      "popularity": 5.7,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1822524",
+      "title": "劇場先行版 風を継ぐもの -はじまり-",
+      "release_date": "2026-11-13",
+      "status": "now",
+      "genre": [
+        "アニメーション"
+      ],
+      "overview": "2027年1月のテレビ放送に先行し、2週間限定で映画館で先行上映。  文久3年6月。京都・壬生浪士組屯所に、記憶を失った1人の隊員が運び込まれる。彼に手差し伸べたのは壬生浪士組の助勤・沖田総司です。「君の名前は立川迅助です」そこから始まる記憶喪失の迅助の、隊士としての日々。幕末の混迷の中、壬生浪士組――新選組はその存在感を強め、迅助たちは激動の波に飲み込んでいく。そして、すべての記憶が速やかに蘇ると、世界は大きな変貌を遂げます――――。",
+      "poster": "https://image.tmdb.org/t/p/w500/zo376iUKWzBG0M1MIpNW3o1tXzJ.jpg",
+      "popularity": 5.0,
       "source": "TMDB"
     },
     {
@@ -101,34 +114,7 @@
       ],
       "overview": "ある事件をきっかけに心を閉ざしてしまった孤独な女子高生・榊ユラは、同級生と一緒に立入禁止の旧校舎を掃除することになる。彼らはそこで、ボロボロになった1台のスマホを見つけるが、突如として画面が起動し不気味な動画が流れはじめる。その動画を目にしたことで呪いのスマホとつながってしまったユラたちは、それ以来「死の通知」を受け取るようになり、1人また1人と命を落としていく。やがてユラは呪いのスマホに隠された衝撃の真実にたどり着くが、それはさらなる恐怖の幕開けに過ぎなかった。",
       "poster": "https://image.tmdb.org/t/p/w500/7ZsxOt6MnEf2Z67sEMJoEPKMPe4.jpg",
-      "popularity": 3.9,
-      "source": "TMDB"
-    },
-    {
-      "id": "tmdb-1823861",
-      "title": "刺青",
-      "release_date": "2026-11-13",
-      "status": "now",
-      "genre": [
-        "ドラマ",
-        "ロマンス"
-      ],
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/4GD7hvB2OaIi5xLL6cv4adsHxZx.jpg",
-      "popularity": 3.7,
-      "source": "TMDB"
-    },
-    {
-      "id": "tmdb-1822524",
-      "title": "劇場先行版 風を継ぐもの -はじまり-",
-      "release_date": "2026-11-13",
-      "status": "now",
-      "genre": [
-        "アニメーション"
-      ],
-      "overview": "2027年1月のテレビ放送に先行し、2週間限定で映画館で先行上映。  文久3年6月。京都・壬生浪士組屯所に、記憶を失った1人の隊員が運び込まれる。彼に手差し伸べたのは壬生浪士組の助勤・沖田総司です。「君の名前は立川迅助です」そこから始まる記憶喪失の迅助の、隊士としての日々。幕末の混迷の中、壬生浪士組――新選組はその存在感を強め、迅助たちは激動の波に飲み込んでいく。そして、すべての記憶が速やかに蘇ると、世界は大きな変貌を遂げます――――。",
-      "poster": "https://image.tmdb.org/t/p/w500/zo376iUKWzBG0M1MIpNW3o1tXzJ.jpg",
-      "popularity": 2.8,
+      "popularity": 3.6,
       "source": "TMDB"
     },
     {
@@ -142,7 +128,21 @@
       ],
       "overview": "猛獣専門の飼育員ジョンファンは、ダンスに夢中な思春期の娘スアと父娘二人で賑やかな毎日を送っていた。しかしある日、韓国全土に謎のゾンビウイルスが蔓延。混乱の中でスアも感染してしまう。祖母の住む海辺の村へ身を寄せたジョンファンは、スアが好きな音楽に反応したり、わずかながら呼びかけに応える姿から、まだ人間の心が残っている事に気づく。感染者の摘発が進む中、愛する娘を守るため、そして人間の心を取り戻させるため、ジョンファンは長年の飼育員の経験を活かし“ゾンビ娘”の前代未聞の極秘トレーニングを開始する！",
       "poster": "https://image.tmdb.org/t/p/w500/aASLRiO8p9xLIvG9EHXSyZ71sPl.jpg",
-      "popularity": 2.7,
+      "popularity": 3.1,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1823861",
+      "title": "刺青",
+      "release_date": "2026-11-13",
+      "status": "now",
+      "genre": [
+        "ドラマ",
+        "ロマンス"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/4GD7hvB2OaIi5xLL6cv4adsHxZx.jpg",
+      "popularity": 3.1,
       "source": "TMDB"
     },
     {
@@ -156,21 +156,18 @@
       ],
       "overview": "人との関わりを拒み孤独に生きてきた主人公の冬子が、年上の男性三束と出会い、自らの孤独や感情と向き合う物語。",
       "poster": "https://image.tmdb.org/t/p/w500/hu59kewfoT7Brzimj8KOliuh5Ih.jpg",
-      "popularity": 2.2,
+      "popularity": 2.4,
       "source": "TMDB"
     },
     {
-      "id": "tmdb-1433339",
-      "title": "ムクドリと人生とレモンパスタ",
+      "id": "tmdb-1806317",
+      "title": "......overcome with あふれた..",
       "release_date": "2026-11-13",
       "status": "now",
-      "genre": [
-        "ドラマ",
-        "ロマンス"
-      ],
-      "overview": "高校教師マルタは、恋人との些細な口論の末、ひとりになってしまう。彼女は、3つのボウルに食材を丁寧に盛り付ける奇妙な“儀式”を始める。小さな行為の積み重ねが、やがて彼女を世界へとつなぎ直していく。",
-      "poster": "https://image.tmdb.org/t/p/w500/dJVt8OJLIzwiOcpJJiwHg88xrdb.jpg",
-      "popularity": 2.0,
+      "genre": [],
+      "overview": "クリーニング店で働くシングルマザーのさくらは、周囲の人々と言葉を交わさないまま日々を過ごしている。彼女が沈黙を続ける理由は、やがて彼女がつづった1通の手紙により明らかになる。",
+      "poster": "https://image.tmdb.org/t/p/w500/lI3GfPTxS6SN0D1BmfbkbmHBaSI.jpg",
+      "popularity": 2.3,
       "source": "TMDB"
     },
     {
@@ -183,20 +180,7 @@
       ],
       "overview": "同じ顔。同じ声。でも、ママじゃない。 “それ”は、最も大切な人の姿で現れる―― 　 あなたはもう、自分の家族を信じられない アカデミー賞®受賞俳優 ジェシカ・チャステイン主演　鬼才ジェームズ・ワンが仕掛ける日常侵蝕ホラー 　夫婦関係に問題を抱える家庭で過ごす7歳の少女、ベラ。 ある日、彼女は自分の部屋のクローゼットから出てきた母親と全く同じ見た目の“何か”と出会う。ベラが「アザ―・マミー」と呼ぶその存在は、ある質問を繰り返し問いかけ、次第に彼女や家族を脅かす存在となってゆく―――。",
       "poster": "https://image.tmdb.org/t/p/w500/qs0kHXbRadmtDIH5EmIoiqV0rX1.jpg",
-      "popularity": 33.6,
-      "source": "TMDB"
-    },
-    {
-      "id": "tmdb-1159206",
-      "title": "ファーザー マザー シスター ブラザー",
-      "release_date": "2026-11-20",
-      "status": "now",
-      "genre": [
-        "ドラマ"
-      ],
-      "overview": "ニュージャージーの田舎町、ダブリン、パリの3都市を舞台に、久しぶりに再会した3組の親子・家族が織りなす会話劇を描く。",
-      "poster": "https://image.tmdb.org/t/p/w500/ph4rTUcsXsGMcLIysFlYxWUdlYu.jpg",
-      "popularity": 5.3,
+      "popularity": 32.5,
       "source": "TMDB"
     },
     {
@@ -209,7 +193,20 @@
       ],
       "overview": "最高の仲間は最高のライバル！315プロダクションのアイドル達が挑むのは、本気のパフォーマンスでぶつかり合うバトルフェス！DRAMATIC STARS、FRAME、彩、High×Joker、神速一魂、THE 虎牙道、F-LAGS、Legendersの8ユニットが、自分たちの個性を全面に打ち出し、自分たちの持てる力を惜しみなく発揮したパフォーマンスでユニットの魅力を最大限にアピール！",
       "poster": "https://image.tmdb.org/t/p/w500/plFgvWR20RF20OXcp6ds2yNSbt7.jpg",
-      "popularity": 4.1,
+      "popularity": 7.1,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1159206",
+      "title": "ファーザー マザー シスター ブラザー",
+      "release_date": "2026-11-20",
+      "status": "now",
+      "genre": [
+        "ドラマ"
+      ],
+      "overview": "ニュージャージーの田舎町、ダブリン、パリの3都市を舞台に、久しぶりに再会した3組の親子・家族が織りなす会話劇を描く。",
+      "poster": "https://image.tmdb.org/t/p/w500/ph4rTUcsXsGMcLIysFlYxWUdlYu.jpg",
+      "popularity": 5.4,
       "source": "TMDB"
     },
     {
@@ -224,7 +221,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/cCujIxpgUxGg0X1X2ItSXCso9ws.jpg",
-      "popularity": 3.6,
+      "popularity": 3.4,
       "source": "TMDB"
     },
     {
@@ -240,7 +237,7 @@
       ],
       "overview": "アストラギウス銀河を二分するギルガメスとバララント。 この二つの勢力は、原因すら定かではない戦争を100年近く続けていた。  “百年戦争”末期――アスガルズ星系第二惑星ヴァルキュリアⅡの前線基地に、一人の女性士官マキ・シュタウフェンベルクが赴任する。 彼女は、寄せ集めの兵士で構成された懲罰部隊にあって、どんな過酷な作戦でもただ一人生還することから“魔女”と呼ばれる兵士、アッシュ・ヴァンプスを調査する任務を密かに受けていた。  戦場の真実は、戦場でしか知ることはできない。  アッシュの部隊に命じられた敵陣への強行降下作戦に、AT（アーマードトルーパー）のパイロットとしてマキは参加を決意する。  生還不可能にも見える作戦の中、戦況は刻一刻と絶望へ向かう。 戦火の中でアッシュを追うマキは、やがて彼女に秘められた真実へと近づいていく――。",
       "poster": "https://image.tmdb.org/t/p/w500/2EQ3JA0NT6bDg0xoZlYWGSBbzqO.jpg",
-      "popularity": 2.5,
+      "popularity": 2.7,
       "source": "TMDB"
     },
     {
@@ -269,7 +266,7 @@
       ],
       "overview": "舞台は1977年のロサンゼルス。『ワンス・アポン・ア・タイム・イン・ハリウッド』から約8年後、クリフ・ブースはスタントマンを引退し、映画館のスタッフやバーテンダーとして働きながら、ハリウッドの裏問題を処理する“スタジオ・フィクサー”として暗躍している。ある日、タレントエージェントのカレン・クロスビーから依頼を受け、人気TVスターのチャーリー・ピーターズをめぐるトラブルに巻き込まれていく。さらに、チャーリーの妻トニー、元プロフットボール選手で今は映画スターの“ホット・ロッド”ことロデリック・ハリソン、そしてロサンゼルスで暗躍する謎のギャング“ヴェルドゥスコ兄弟”らが入り乱れ、クリフは再び暴力・陰謀・欲望が渦巻くハリウッドの闇へ踏み込んでいく。",
       "poster": "https://image.tmdb.org/t/p/w500/gEqfmochcRmyDQFThatTKQfH9GT.jpg",
-      "popularity": 23.2,
+      "popularity": 24.3,
       "source": "TMDB"
     },
     {
@@ -283,7 +280,7 @@
       ],
       "overview": "裕福なウィンチェスター家の住み込み家政婦として雇われたミリーは、理想の仕事に就いたと思っていたが、邸内にはどこか不穏な空気が漂っていた。妻のニーナから理不尽な要求を突きつけられ、生意気な娘のセシリアや寡黙な庭師のエンツォからも冷たい視線を向けられるなか、夫のアンドリューだけが彼女に優しく接してくれていた。やがて、ミリーが感じていた違和感はある秘密につながっていく。",
       "poster": "https://image.tmdb.org/t/p/w500/1bhR7OMdCvBYiEmqvwesfcN5qKT.jpg",
-      "popularity": 24.8,
+      "popularity": 25.1,
       "source": "TMDB"
     },
     {
@@ -298,7 +295,7 @@
       ],
       "overview": "魔女の家系であるオーウェンズ家の姉妹サリーとジリアンは、一族に代々受け継がれる「恋した相手が必ず死んでしまう」という呪いのせいで、波乱万丈な人生を歩んできた。サリーは娘のカイリーとアントニアには“普通”の生活を送らせようと、魔法や呪いの存在を知らせないまま育ててきた。そんな彼女たちに、家族の運命を揺るがす最大の危機が訪れる。",
       "poster": "https://image.tmdb.org/t/p/w500/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
-      "popularity": 20.2,
+      "popularity": 19.7,
       "source": "TMDB"
     },
     {
@@ -313,7 +310,7 @@
       ],
       "overview": "ドラッグや暴力に明け暮れる19歳の青年トミーは、ある夜、仲間たちと別れた直後に誘拐され、人里離れた屋敷の地下室で目を覚ます。首輪と鎖でつながれたトミーは、家族のような夫婦と息子に囲まれ、再教育を受けることになるが、その真の目的とは？",
       "poster": "https://image.tmdb.org/t/p/w500/d3EhDr1vCtXD67Yc3I5Ln1JBSbz.jpg",
-      "popularity": 8.3,
+      "popularity": 8.1,
       "source": "TMDB"
     },
     {
@@ -330,21 +327,37 @@
       ],
       "overview": "ハッピーを広めるため地球に降り立った ハッピー星人のタコピーは、 人間の女の子しずかと出会う。 ピンチを救ってもらったタコピーは、 しずかの笑顔を取り戻すため、 不思議な力を持つハッピー道具で奔走する。 しかし、しずかはおうちと学校で 何か事情を抱えているようで･･･。 これは、ぼくときみの 最高にハッピーな物語────",
       "poster": "https://image.tmdb.org/t/p/w500/dM9eKAo5g5XiQcgEynX02WxTWr4.jpg",
-      "popularity": 2.7,
+      "popularity": 2.9,
       "source": "TMDB"
     },
     {
-      "id": "tmdb-1115085",
-      "title": "ブルース・リーと101匹ドラゴン大行進!",
+      "id": "tmdb-1807509",
+      "title": "三代目 J SOUL BROTHERS 15TH ANNIVERSARY STADIUM LIVE  \"JSB FOREVER ～ONE～\" THE MOVIE",
       "release_date": "2026-11-27",
       "status": "now",
       "genre": [
-        "ドキュメンタリー",
-        "履歴"
+        "音楽",
+        "ドキュメンタリー"
       ],
-      "overview": "1973年に32歳の若さで急逝した伝説のアクションスター、ブルース・リー。彼の死後、香港をはじめ世界中の映画会社が“第2のブルース・リー”を求めて、無数のそっくりさん映画「ブルースプロイテーション」を量産した。本作は、生前の貴重な秘蔵映像と、ブルース・リィ、ブルース・リ、ドラゴン・リーといった当時のクローン俳優たちやサモ・ハン、倉田保昭ら香港映画界の関係者への6年間にわたるインタビューを通じ、熱狂と狂乱の映画史の裏側に迫るドキュメンタリー。",
-      "poster": "https://image.tmdb.org/t/p/w500/fK0vCpD0Jm0KqZVIG8WQ5aM6rUm.jpg",
-      "popularity": 1.9,
+      "overview": "2025年10月、デビュー15周年を記念して幕を開けた、三代目 J SOUL BROTHERS初の単独スタジアムライブ『三代目 J SOUL BROTHERS 15TH ANNIVERSARY STADIUM LIVE “JSB FOREVER 〜ONE〜”』。2026年4月11日・12日に東京・味の素スタジアムで開催された公演を、全45曲余すことなくライブフィルムとして映画化。15周年YEARの締めくくりに、三代目 J SOUL BROTHERSが刻んできた15年の軌跡と、今この瞬間の熱狂を、映画館の大スクリーンに映し出す。2026年4月11日・12日に東京・味の素スタジアムで開催された公演を、全45曲余すことなくライブフィルムとして映画化。15周年YEARの締めくくりに、三代目 J SOUL BROTHERSが刻んできた15年の軌跡と、今この瞬間の熱狂を、映画館の大スクリーンに映し出す。さらに、3面スクリーンで圧倒的な映像体験を楽しめるSCREENX、モーションチェアや水・風などの特殊効果でライブの臨場感を全身で味わえる4DX、そしてSCREENXと4DXを融合したULTRA 4DXでも上映。",
+      "poster": "https://image.tmdb.org/t/p/w500/aaqZDqgV6BUUJPhjd1JErd2hqyG.jpg",
+      "popularity": 2.3,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1774734",
+      "title": "うみねこのなく頃に～Stage of the golden Witch～Episode 8 EVE",
+      "release_date": "2026-11-28",
+      "status": "now",
+      "genre": [
+        "謎",
+        "ホラー",
+        "犯罪",
+        "ファンタジー"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/tJ37nfj8hx775m7hOHKY9G37JlG.jpg",
+      "popularity": 2.3,
       "source": "TMDB"
     },
     {
@@ -361,7 +374,7 @@
       ],
       "overview": "ディズニー長編アニメーション作品としては初となる、ディズニーヒロイン史上初の“現代の女子高校生”が主人公の＜ビリー＞による全く新しい魔法の物語。 型破りな性格で学校でも周囲になじめない高校生の少女・ビリーが魔法の力に目覚め、新たな世界での大冒険へと導かれていく―。",
       "poster": "https://image.tmdb.org/t/p/w500/5PiV9NozyoHQEfedlic1qIeXiMH.jpg",
-      "popularity": 46.5,
+      "popularity": 43.8,
       "source": "TMDB"
     },
     {
@@ -377,7 +390,7 @@
       ],
       "overview": "1939年から分岐したレトロフューチャーな未来都市メトロピアを舞台に、人間と宇宙人が共存する世界で、最後の人間探偵レイモンド・ガンが人気スターのヴィーナス・ノヴァの素行調査を依頼され、殺人事件や企業汚職、異星人社会の緊張など複雑な問題に巻き込まれていく。",
       "poster": "https://image.tmdb.org/t/p/w500/15UtuuALdJ2Oo2Y7Ke2xwu78QJu.jpg",
-      "popularity": 19.0,
+      "popularity": 19.3,
       "source": "TMDB"
     },
     {
@@ -393,20 +406,7 @@
       ],
       "overview": "2023年7月より、TBS 日曜劇場枠にて放送されたテレビドラマ「VIVANT」。 平凡な商社マン・乃木憂助（堺雅人）が、日本国内に実在すると噂される自衛隊の極秘組織「別班」の疑いをかけられ、 国際テロ組織「テント」や公安警察の思惑が絡み合う壮大な戦いに身を投じていく物語は、多くの視聴者を魅了した。  そして2026年7月からは、待望の続編として異例の2クール連続という特大スケールで放送。 アゼルバイジャンでの大規模ロケなども敢行され、全てがグレードアップ。 視聴率や無料配信の再生数等、テレビドラマにおける前人未踏の記録を次々と打ち立て、日本中を再び熱狂の渦に巻き込んだ。  そんな多くの伝説を打ち立てた『VIVANT』は、2026年12月4日公開での映画化が決定。 全ての“謎”を解き明かす大冒険、オールスターキャスト勢ぞろいの競演。 敵か味方か、味方か敵か、正義か悪か、裏切りか愛か―― 。 世の中の話題を席巻し続け、「VIVANT」YEAR となった2026年のまさに“ラストピース”。 多くの視聴者に愛され、熱狂の渦に巻き込んだ『VIVANT』は、スクリーンで集大成を迎える―― 。",
       "poster": "https://image.tmdb.org/t/p/w500/6OJ7DfMwC7FbibWO8zIniBwv6Ox.jpg",
-      "popularity": 7.6,
-      "source": "TMDB"
-    },
-    {
-      "id": "tmdb-1168719",
-      "title": "静かな友人",
-      "release_date": "2026-12-04",
-      "status": "now",
-      "genre": [
-        "ドラマ"
-      ],
-      "overview": "舞台はドイツの学園都市にある植物園。一本のイチョウの木を軸に、1908年、1972年、2020年という三つの時代の人々の人生が交錯し、自然と人間のあいだに宿る神秘的なつながりを重厚かつ独創的な映像美で描き出す。",
-      "poster": "https://image.tmdb.org/t/p/w500/hHUN0a4sswgPTmM4TogFrl3OSgR.jpg",
-      "popularity": 4.7,
+      "popularity": 6.6,
       "source": "TMDB"
     },
     {
@@ -422,7 +422,20 @@
       ],
       "overview": "リロが用事で出かけている間、スクラッチの世話を任されたスティッチ。しかしスクラッチは行く先々で騒動を巻き起こし、スティッチは振り回されることに…。一見キュートな見た目に反してハチャメチャなスクラッチという最大のライバルの登場に、果たしてスティッチの運命は!?",
       "poster": "https://image.tmdb.org/t/p/w500/du0AkzAcRRQlacAfuQcBg2xPcJG.jpg",
-      "popularity": 4.7,
+      "popularity": 4.8,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1168719",
+      "title": "静かな友人",
+      "release_date": "2026-12-04",
+      "status": "now",
+      "genre": [
+        "ドラマ"
+      ],
+      "overview": "舞台はドイツの学園都市にある植物園。一本のイチョウの木を軸に、1908年、1972年、2020年という三つの時代の人々の人生が交錯し、自然と人間のあいだに宿る神秘的なつながりを重厚かつ独創的な映像美で描き出す。",
+      "poster": "https://image.tmdb.org/t/p/w500/hHUN0a4sswgPTmM4TogFrl3OSgR.jpg",
+      "popularity": 4.6,
       "source": "TMDB"
     },
     {
@@ -437,7 +450,7 @@
       ],
       "overview": "ロンドンで交通整理員として働く内気な青年コリンは、クリスマスの夜、圧倒的なルックスと存在感を放つバイカーのレイと出会い、恋に落ちる。しかし、レイが生きる世界では、支配と服従が絶対のルールだった。戸惑いながらも彼の世界へと足を踏み入れていくコリン。やがて二人の関係を通して、自分が本当に望む生き方と向き合うことになる。",
       "poster": "https://image.tmdb.org/t/p/w500/13nQH3LSqpBfebD2tPOWFToqgmS.jpg",
-      "popularity": 4.5,
+      "popularity": 4.3,
       "source": "TMDB"
     },
     {
@@ -451,7 +464,7 @@
       ],
       "overview": "クリスマスの本当の意味を見失ったサンタクロースが、魔法の力を失い、ただのおじさんとしてショッピングモールを支配するギャングに立ち向かう。",
       "poster": "https://image.tmdb.org/t/p/w500/bew9Mt8o1jgijcG5TptQOWMfz0g.jpg",
-      "popularity": 29.5,
+      "popularity": 27.2,
       "source": "TMDB"
     },
     {
@@ -466,7 +479,7 @@
       ],
       "overview": "水上都市に隠された秘宝を巡り、新たなミステリーの幕が上がる  帝から壬氏にとある命が下された。 それは、5年前に後宮で命を落とした妃の“故郷へ帰りたい”という最期の願いを叶えること。  彼女を家族の元へと返すため、遺体を確認すると、 まるで生きているかのように美しい姿のまま眠っていた。 遺体の謎を解き明かすため、猫猫は壬氏に連れられ、 未の一族が治める南の地・未南州へと旅に出る。  辿り着いたのは、活気あふれる水上都市。 見たことのない薬や植物に心躍らせる猫猫だったが、 その地では前頭領が隠した財宝を巡り水賊が暴れまわり、不穏な空気が漂っていた。  「何も起こらないといいが―」  壬氏の嫌な予感は的中し、妃の葬儀当日に起きた大事件をきっかけに、 想像を超える事態へと発展していくー",
       "poster": "https://image.tmdb.org/t/p/w500/jGj3GcsFCG9vCEQMk3K1NVz6bgX.jpg",
-      "popularity": 13.9,
+      "popularity": 13.8,
       "source": "TMDB"
     },
     {
@@ -481,7 +494,7 @@
       ],
       "overview": "ミネソタ州の雪深い田舎町ノーマルに臨時保安官として赴任したユリシーズは、住民たちの温かさに触れ、穏やかな日々を送っていた。ある日、銀行強盗が発生し、現場に駆けつけたユリシーズは町の重大な秘密を知ってしまう。直後、町民たちの態度が一変し、全町民が彼に襲いかかる。絶体絶命の状況で、ユリシーズは秘められた戦闘能力を解き放ち、壮絶な戦いに挑む。",
       "poster": "https://image.tmdb.org/t/p/w500/6h95Lz0M9G4t7B3IMpXtWOXLblP.jpg",
-      "popularity": 8.7,
+      "popularity": 8.4,
       "source": "TMDB"
     },
     {
@@ -500,6 +513,20 @@
       "source": "TMDB"
     },
     {
+      "id": "tmdb-1317512",
+      "title": "ジュインはリンゴが嫌い",
+      "release_date": "2026-12-11",
+      "status": "now",
+      "genre": [
+        "ドラマ",
+        "コメディ"
+      ],
+      "overview": "快活で物怖じしない17歳の女子高生ジュインが主人公。怒りと勢いに任せて口にした言葉がきっかけで校内に騒動を巻き起こし、匿名の手紙が届き始めたことから、彼女の平穏な日常が崩れていく。",
+      "poster": "https://image.tmdb.org/t/p/w500/A3yTrZi1hSGTYcAEqEPXd3FO2sG.jpg",
+      "popularity": 2.5,
+      "source": "TMDB"
+    },
+    {
       "id": "tmdb-1741752",
       "title": "超宇宙刑事ギャバン インフィニティVSライヤ",
       "release_date": "2026-12-11",
@@ -511,21 +538,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/vqExTP9KJhier7emmYKTDyEmCaw.jpg",
-      "popularity": 2.9,
-      "source": "TMDB"
-    },
-    {
-      "id": "tmdb-1317512",
-      "title": "ジュインはリンゴが嫌い",
-      "release_date": "2026-12-11",
-      "status": "now",
-      "genre": [
-        "ドラマ",
-        "コメディ"
-      ],
-      "overview": "快活で物怖じしない17歳の女子高生ジュインが主人公。怒りと勢いに任せて口にした言葉がきっかけで校内に騒動を巻き起こし、匿名の手紙が届き始めたことから、彼女の平穏な日常が崩れていく。",
-      "poster": "https://image.tmdb.org/t/p/w500/A3yTrZi1hSGTYcAEqEPXd3FO2sG.jpg",
-      "popularity": 2.4,
+      "popularity": 2.2,
       "source": "TMDB"
     },
     {
@@ -540,7 +553,7 @@
       ],
       "overview": "異なる3つの世界から集いし愛すべき英雄たちが、破滅的な衝突の運命に直面する。彼らは、これまで経験したことのないような、存亡をかけた脅威に立ち向かうことになる。",
       "poster": "https://image.tmdb.org/t/p/w500/sayTzWRvCFtDh9UzYMN0vLeXINF.jpg",
-      "popularity": 1326.3,
+      "popularity": 1623.6,
       "source": "TMDB"
     },
     {
@@ -554,7 +567,7 @@
       ],
       "overview": "帝国を掌握してから20年近くが経過した今、ポール・アトレイデスは冷酷な皇帝となっていた。かつての同盟者たちが姿を現し、恐るべき新たな脅威が台頭する中、彼は自らの統治がもたらした結果と向き合わねばならない。至る所に裏切りの影が潜む中、帝国崩壊の幻影と、長年行方不明だった最愛の女性の再来に苦しめられるポールは、壮大な陰謀の渦中へと引きずり込まれていく。その謎の中心にいるのは、チャニであった。敵が迫り来る中、ポールは「権力の真の代償」と、最も愛する者たちの運命に直面することになる。",
       "poster": "https://image.tmdb.org/t/p/w500/1MQA1Wg2dK7KmvsM5UOXXdMqrDd.jpg",
-      "popularity": 358.4,
+      "popularity": 384.8,
       "source": "TMDB"
     },
     {
@@ -569,7 +582,7 @@
       ],
       "overview": "1977 年、軍事政権下のブラジル。カーニバルの喧騒に紛れ、男は再び街へと舞い戻る。過去を消し身分を隠し、抑圧された僅かな自由にすがる人々と猜疑心渦巻くこの国で、「ある目的」を果たすために……。",
       "poster": "https://image.tmdb.org/t/p/w500/j4uObYUBht95uiIxGy8VqVmHwet.jpg",
-      "popularity": 7.4,
+      "popularity": 7.6,
       "source": "TMDB"
     },
     {
@@ -583,7 +596,7 @@
       ],
       "overview": "中学時代は人気者だったイシカワは、進学した高校で周囲にうまくなじめず居場所を失い、いじめの標的となってしまう。持ち前の明るさで逆境を乗り越えようとするイシカワだったが、いじめは止まらず確実に彼の心身をむしばんでいく。やがて彼は、学校最大のイベントである秋の文劇祭で大逆転を果たすべく立ち上がり、周囲を巻き込みながら前向きに突き進んでいく。",
       "poster": "https://image.tmdb.org/t/p/w500/v8m5wCfmr5nFpsSQwN4LvfdP3X6.jpg",
-      "popularity": 2.1,
+      "popularity": 2.0,
       "source": "TMDB"
     },
     {
@@ -597,8 +610,8 @@
         "ファンタジー"
       ],
       "overview": "雪が舞い落ちるクリスマスの町に、ゲーム「ジュマンジ」のキャラクターや動物たちが現実世界に現れる。ゲームと現実の境界が崩壊し、町は大混乱に陥る。スペンサーは家族と協力し、暴走するジュマンジを元の世界に戻す方法を探し、平和なクリスマスを取り戻そうと奮闘する。",
-      "poster": "https://image.tmdb.org/t/p/w500/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
-      "popularity": 36.4,
+      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "popularity": 39.2,
       "source": "TMDB"
     },
     {
@@ -615,7 +628,7 @@
       ],
       "overview": "新しい街に引っ越してきた姉弟ギャビーとセバスチャンは、慣れない生活に戸惑い、孤独を感じていた。そんな彼らの前に、赤と白の縞模様の帽子をかぶった不思議なネコ・キャットが現れる。キャットは持ち前の陽気さと想像力で姉弟を笑顔にしようとするが、その自由奔放な振る舞いが思わぬ大騒動を巻き起こす。姉弟はキャットとの奇想天外な冒険を通じて、本当に大切なものを見つめ直していく。",
       "poster": "https://image.tmdb.org/t/p/w500/ltbl17lqYWdbHfgfsm5BPujOS4f.jpg",
-      "popularity": 20.2,
+      "popularity": 22.2,
       "source": "TMDB"
     },
     {
@@ -645,7 +658,21 @@
       ],
       "overview": "アイルランドでウェディング・バンドのフロントマンとして活動するリックは、かつて故郷のカンザスでシンガーソングライターになる夢を抱いていた。ある結婚式で元人気アイドルのダニーと出会い、意気投合するが、半年後、リックの未完の曲がダニーによって世界的ヒットを記録する。",
       "poster": "https://image.tmdb.org/t/p/w500/q35pPgKa3wiyd2OX9YgrAdqSjO9.jpg",
-      "popularity": 4.0,
+      "popularity": 3.8,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1657317",
+      "title": "BYE BYE LOVE 探偵はBARにいる",
+      "release_date": "2026-12-25",
+      "status": "upcoming",
+      "genre": [
+        "謎",
+        "アクション"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/dfvluW2GfSHcZUIOteBuQnohHE5.jpg",
+      "popularity": 3.6,
       "source": "TMDB"
     },
     {
@@ -660,7 +687,7 @@
       ],
       "overview": "1999年12月31日、冴えない高校生イーライと親友ダニーは、憧れの同級生ローラが参加するニューイヤー・パーティーに潜り込む。新年を迎えた瞬間、2000年問題が現実となり、街中の家電やコンピュータ、おもちゃが次々と若者たちの命を奪っていく。",
       "poster": "https://image.tmdb.org/t/p/w500/vWigdAG9Q4xrlbcWcBOYkIJZ4sb.jpg",
-      "popularity": 3.0,
+      "popularity": 3.1,
       "source": "TMDB"
     },
     {
@@ -684,21 +711,7 @@
       "genre": [],
       "overview": "優護（江口 慶）は、幼い頃から「他人の聞いている音」が聞こえる少年だった。 その声を書き留めた「音ノート」は、中学2年生になった今、82冊を数える。\r 彼には幼少期に母から愛されなかったトラウマがある。現在は優しい里母と寡黙な里父（佐藤二朗）の元で穏やかに暮らしているが、家でも学校でも本音を隠し、波風を立てないよう息を潜めて生きている。クラスでいじめのターゲットになっている乙木理穂（具志川莉央）に対しても、優護は自分を守るため見て見ぬふりをしていた。\r 夏休みを控えたある日の放課後。優護は下校途中で、廃屋で“フォーリー”（映画の効果音）作りに打ち込む理穂の姿を目撃する。フォーリーアーティストになるのが夢だと語る理穂。それは、優護が未知の世界に触れた瞬間だった。\r 夏休み。理穂と仲良しの古道具屋のおっちゃん（柄本明）が貸してくれたフォーリーに関する本を片手に、2人はフォーリー作りに挑戦することに。\r 手持ち花火の音、ローファーの足音、空を切り裂く棒の音ーー。\r 身近なものから、映像に合わせた音を生み出していく魔法のようなフォーリーに、優護はたちまち魅了され、次々とアイデアを出していく。一方の理穂も、仲間と一緒に作る喜びを感じながら、表現を通して自分の殻を破っていく。誰にも理解されないと思っていた孤独な2人は「音」を通して共鳴し、お互いにかけがえのない存在になっていく。\r 自由で楽しかった夏休みが終わり、2学期が始まった。フォーリーの出来栄えの良さに、映画部が2人を勧誘する。ところが、教室の過酷な現実が再び2人を追い詰めていくーー。",
       "poster": "https://image.tmdb.org/t/p/w500/3q45ehdOez7k8yDG2jhnmkeF85B.jpg",
-      "popularity": 2.0,
-      "source": "TMDB"
-    },
-    {
-      "id": "tmdb-1657317",
-      "title": "BYE BYE LOVE 探偵はBARにいる",
-      "release_date": "2026-12-25",
-      "status": "upcoming",
-      "genre": [
-        "謎",
-        "アクション"
-      ],
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/dfvluW2GfSHcZUIOteBuQnohHE5.jpg",
-      "popularity": 3.4,
+      "popularity": 2.1,
       "source": "TMDB"
     },
     {
@@ -712,7 +725,7 @@
       ],
       "overview": "かつて嵐で壊滅的なダメージを受けた小さな町。焼き団子を売りながら孤独に暮らす老婦人タエは、ある日、雑木林で人間とは思えない異形の生き物の赤ん坊を見つける。町の人々がその存在を気味悪がるなか、タエは赤ん坊を“ハル”と名付け、大切に守り育てようとする。",
       "poster": "https://image.tmdb.org/t/p/w500/ueMQ0ZeiAsP7O0zfjqJ6ISgjWnQ.jpg",
-      "popularity": 1.4,
+      "popularity": 1.5,
       "source": "TMDB"
     },
     {
@@ -725,7 +738,7 @@
       ],
       "overview": "20年前、父・哲也は仕事先で訪れた山奥の廃村から帰宅した後、異変をきたし、自ら命を絶った。幼い春馬の記憶には、何かに怯え、別人のように変わり果てた父の姿が焼きついていた。  2026年。27歳になった春馬は、母の死をきっかけに、長年封印してきた父の死の真相と向き合うことになる。遺された日記を手がかりに調査を進める中で、春馬は各地で起きる不可解な失踪事件や、山奥の村で今なお続く謎の儀式の存在を知る。  そしてその先で、春馬は“巨頭オ”と呼ばれる禁忌の怪異の存在に辿り着く――。",
       "poster": "https://image.tmdb.org/t/p/w500/sTeAfh4rVEFw1lrpD9bFjoarhtK.jpg",
-      "popularity": 1.3,
+      "popularity": 1.4,
       "source": "TMDB"
     },
     {
@@ -749,7 +762,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/qSYXXdvJbu5ToIxQgl8p5ifgUGW.jpg",
-      "popularity": 0.9,
+      "popularity": 0.8,
       "source": "TMDB"
     },
     {
@@ -764,7 +777,7 @@
       ],
       "overview": "ソウル都心の超高層ビル。突如発生した未知のバイオテロにより封鎖され逃げ場なきビルに残されたバイオテクノロジー教授であるクォン・セジョン（チョン・ジヒョン）らは、粘る糸を引きながら猛スピードで襲い来る“未知の感染者たち”が、集団知性を持ち、進化し続けることに気づく。生存者たちはヤツらから逃げ切り、超高層ビルから脱出することが出来るのかー──？",
       "poster": "https://image.tmdb.org/t/p/w500/zrYz4XEfT4Rx6Div0wPFfQwyFqK.jpg",
-      "popularity": 17.9,
+      "popularity": 16.2,
       "source": "TMDB"
     },
     {
@@ -779,7 +792,7 @@
       ],
       "overview": "巨大隕石の衝突から5年後、地下シェルターで生活するジョン・ギャリティとその家族は、フランスに存在するとされる「約束の地」を目指して命懸けの移住を決意する。荒廃した世界で新たな脅威に立ち向かう彼らの姿を描く。",
       "poster": "https://image.tmdb.org/t/p/w500/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg",
-      "popularity": 9.8,
+      "popularity": 9.6,
       "source": "TMDB"
     },
     {
@@ -796,7 +809,7 @@
       ],
       "overview": "羊飼いの少年ダビデは、預言者サムエルによって密かに将来の王として選ばれる。巨人ゴリアテとの戦いで知恵と勇気を武器に勝利し英雄となるが、現王サウルの嫉妬を招き命を狙われる。逃亡と試練の日々の中で家族と仲間をアマレク人に奪われ、自責の念にとらわれるが、母の言葉を思い出し自らの原点を取り戻す。捕らわれた人々の前で歌い始めると、その想いが人々に勇気を与え運命を切り開く力となる。王冠ではなく王国の魂を守る者として、ダビデは真の王へと歩みを進める。",
       "poster": "https://image.tmdb.org/t/p/w500/7lFG1WrCwAxBfyGK8ahlBVzXno7.jpg",
-      "popularity": 5.1,
+      "popularity": 4.7,
       "source": "TMDB"
     },
     {
@@ -809,7 +822,7 @@
       ],
       "overview": "光の届かない場所で生まれた歌声が、台湾全土をやさしく包み込んだ──。 女子刑務所で誕生した女児を大切に育てる母親と、辛い過去を抱えた4人の受刑者たち。 しかし、娘に“失明の危機”が迫り、「最後に最高の思い出を！」と合唱団を結成する。 反発を重ねながらも、歌を通して絆を深めていく姿は、世代を超えて人々の心を揺さぶり、",
       "poster": "https://image.tmdb.org/t/p/w500/ryCanTADyAo7bqRr1aca2ThuTeE.jpg",
-      "popularity": 3.1,
+      "popularity": 2.8,
       "source": "TMDB"
     },
     {
@@ -837,7 +850,7 @@
       ],
       "overview": "グレッグ（ベン・スティラー）は、息子ヘンリー（スカイラー・ギソンド）の恋人オリヴィア（アリアナ・グランデ）との初対面に臨む。元FBI交渉人のオリヴィアは、義父ジャック（ロバート・デ・ニーロ）との関係を築こうとするが、グレッグは息子の純粋さを心配し、二人の関係に反対する。家族間で繰り広げられるコミカルなバトルが描かれる。",
       "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-      "popularity": 32.0,
+      "popularity": 30.8,
       "source": "TMDB"
     },
     {
@@ -852,7 +865,7 @@
       ],
       "overview": "裕福な者から財産を奪い、貧しい人々に分け与える英雄として知られるロビン・フッド。しかし、戦乱の世を生き抜くために殺戮と略奪を繰り返してきた無法者であり、年老いた彼は孤独な生活を送っていた。ある日、かつての仲間リトル・ジョンとの再会をきっかけに、再び戦いに巻き込まれて重傷を負い、人里離れた修道院へと辿り着く。",
       "poster": "https://image.tmdb.org/t/p/w500/zxH5rmJQuJMfCKzuEmIncFVySd1.jpg",
-      "popularity": 11.5,
+      "popularity": 11.1,
       "source": "TMDB"
     },
     {
@@ -867,7 +880,7 @@
       ],
       "overview": "⽶国⼀の製薬会社の弁護⼠として働くエリオットは娘のリドリーを連れて、創業家のレオポルド⼀族が待つ別荘に向かう道中、⼦どものユニコーンを轢いてしまう。ユニコーンに病気を癒す不思議な⼒があると知った彼らは⼀儲けしようと画策するが、我が⼦を奪われた怒れる親ユニコーンが容赦なく襲い掛かる。",
       "poster": "https://image.tmdb.org/t/p/w500/gXKK70iltV8zMUlAFeZMNCGAveZ.jpg",
-      "popularity": 7.2,
+      "popularity": 6.5,
       "source": "TMDB"
     },
     {
@@ -881,7 +894,7 @@
       ],
       "overview": "朝鮮王朝第6代王イ・ホンウィは、叔父のクーデターにより退位し上王となるが、臣下たちが復位を図ったことが発覚し流刑に処されてしまう。一方、寧越・鉱泉谷の村長オム・フンドは、高官の流刑地になれば村が豊かになると考え、“陸の孤島”と呼ばれる清泠浦に流刑となった高官を受け入れることを決める。フンドと村人たちは村の未来を託すことになる罪人を待つが、送られてきたのは期待していた高官ではなく、王位を追われ失意に暮れる若者イ・ホンウィだった。",
       "poster": "https://image.tmdb.org/t/p/w500/p7DknPO3chBXfFkCSE5NyLiMnx0.jpg",
-      "popularity": 4.4,
+      "popularity": 4.3,
       "source": "TMDB"
     },
     {
@@ -895,7 +908,7 @@
       ],
       "overview": "入学式当日の朝、高校生活に胸を膨らませていた家谷家の長男・光太郎は、父親の一郎から同じ高校に通うことを告げられる。さらには、母親の静香、妹で小学生の春香、 そしてペットのゴメスまで同じ高校に“同級生”として通うことを知らされる。光太郎の輝かしい高校生活は一体どうなってしまうのか。家谷家の面々に巻き込まれる形で、光太郎の波乱万丈な 高校生活が幕を開ける。一郎が青春を謳歌することで巻き起こる前代未聞の青春騒動の行方は？！",
       "poster": "https://image.tmdb.org/t/p/w500/jc5tri93P05ydZEF1PbuM7VVNBw.jpg",
-      "popularity": 2.3,
+      "popularity": 2.2,
       "source": "TMDB"
     },
     {
@@ -914,17 +927,6 @@
       "source": "TMDB"
     },
     {
-      "id": "tmdb-1725084",
-      "title": "とびらをあけたら",
-      "release_date": "2027-01-08",
-      "status": "upcoming",
-      "genre": [],
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/eixf47T7oeV7fkpsJM1fEibcnuR.jpg",
-      "popularity": 0.9,
-      "source": "TMDB"
-    },
-    {
       "id": "tmdb-1520395",
       "title": "メイメイ",
       "release_date": "2027-01-08",
@@ -934,7 +936,18 @@
       ],
       "overview": "母国を離れて日本で俳優をする妹と、台湾の大企業で働く姉。歳が離れ、性格も似ていないふたりの隔たりを、実の姉妹である台湾の俳優のふたりが日本を舞台に演じる。自身も台湾から日本に移り住んだ蘇鈺淳監督が家族関係をベースに、コミュニケーションの不確かさや人と人とのつながりの不可思議さを描く。",
       "poster": "https://image.tmdb.org/t/p/w500/yzIEeq7xsbPUCdxQIKcZiVvVBxO.jpg",
-      "popularity": 1.0,
+      "popularity": 1.1,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1725084",
+      "title": "とびらをあけたら",
+      "release_date": "2027-01-08",
+      "status": "upcoming",
+      "genre": [],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/eixf47T7oeV7fkpsJM1fEibcnuR.jpg",
+      "popularity": 0.9,
       "source": "TMDB"
     },
     {
@@ -949,7 +962,7 @@
       ],
       "overview": "元極秘工作員アダム・グレイは、恩人の命を奪った組織的詐欺集団への復讐を果たしたが、再び悪に堕ちたかつての仲間たちを粛清するため立ち上がる。",
       "poster": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
-      "popularity": 13.6,
+      "popularity": 14.7,
       "source": "TMDB"
     },
     {
@@ -963,7 +976,7 @@
       ],
       "overview": "第二次世界大戦終結直後、米陸軍精神科医ダグラス・ケリー中佐は、元国家元帥ヘルマン・ゲーリングらナチス高官たちの精神鑑定という異例の任務を任される。連合国側が国際軍事裁判の実現に奔走するなか、ケリーは“患者”たちと向き合い、ゲーリングとの危険な心理戦へと引き込まれていく。",
       "poster": "https://image.tmdb.org/t/p/w500/xthXNYltOOm80vW5Kxjzxx5gvQ6.jpg",
-      "popularity": 10.3,
+      "popularity": 9.7,
       "source": "TMDB"
     },
     {
@@ -979,7 +992,7 @@
       ],
       "overview": "デュランダルが提唱した、遺伝子によって人の運命を定める「デスティニープラン」の崩壊後 新たな平和秩序の実現に向けて、オーブ連合首長国代表・カガリを中心に、 世界平和監視機構「コンパス」の創設が進められていた。  C.E.74。大きな戦いを終えた世界で、シンは自らが進むべき道を見出せずにいた。 そんな折、ザフトからオノゴロ島のコンパス暫定基地へ、かつての戦場を戦い抜いたモビルスーツが移送される。 しかしその夜、「ストライクフリーダムガンダム」が何者かによって強奪されてしまう。  事件の拡大を阻止し、奪われた機体を取り戻すため、そして守るべきもののため シンたちは再び戦いへと身を投じていく――。",
       "poster": "https://image.tmdb.org/t/p/w500/oaVT7ZdNgZnBmq1Hncb072qJ5dD.jpg",
-      "popularity": 4.4,
+      "popularity": 4.3,
       "source": "TMDB"
     },
     {
@@ -1036,7 +1049,7 @@
       ],
       "overview": "飛べない鳥たちが平和に暮らす島、バードアイランド。太いまゆ毛がトレードマークの怒りんぼうのレッドは、愛するシルヴァーと結婚し、３児のパパに！しかし、好奇心旺盛な高校生の息子・グライダーや反抗期真っただ中のティーンエイジャーの娘・ジューンとの関係には頭を悩ませる日々。そんな中、妻シルヴァーの仕事復帰が決まり、まだ赤んぼうの末っ子・オリーのお世話を一人で引き受けることに。慣れない子育てに大奮闘するレッド。そんな中、バードアイランド史上最大の危機が訪れる―。",
       "poster": "https://image.tmdb.org/t/p/w500/tCu74x8KMTJ9UZreG7wQkm68Qs5.jpg",
-      "popularity": 25.7,
+      "popularity": 25.1,
       "source": "TMDB"
     },
     {
@@ -1051,7 +1064,7 @@
       ],
       "overview": "ネットで未成年者を狙う大人たちをあぶり出す「おとり捜査」の様子を流すリアリティTV。 未成年者になりすました「おとり」で大人たちを誘い出し、隠しカメラでその姿を撮影、クリス・ハンセンが犯罪者になりえる人間を直接追及する。しかし視聴率を上げ、番組をさらに人気番組へと押し上げるため、ハンセンの行動は次第にエスカレート。大スクープを追い求めるその姿勢に、やがて周囲からはジャーナリズムやモラルのあり方を疑問視する声も上がっていく。",
       "poster": "https://image.tmdb.org/t/p/w500/wqzFMOXLvt9EF5EkNGeI4QLaALE.jpg",
-      "popularity": 21.6,
+      "popularity": 21.5,
       "source": "TMDB"
     },
     {
@@ -1067,7 +1080,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/gwCkxybuaslQpdlSfKax172meB8.jpg",
-      "popularity": 1.6,
+      "popularity": 1.5,
       "source": "TMDB"
     },
     {
@@ -1078,7 +1091,7 @@
       "genre": [],
       "overview": "主人公は、夫・幹夫の退社を機に夫の実家がある田舎に移住することを決めた霧島郁子。結婚して30年近く。共働きかつワンオペ育児を卒業し、二人の娘たちも独立し、親元を離れていった。都会のマンションから念願の庭付き一戸建てに。悠々自適なセカンドライフを送るはずが、待っていたのは閉鎖的な地域社会のしがらみばかり。そんな郁子に目をつけた老齢の女性市議の後押しで市議会議員に立候補することになった郁子の運命は――。",
       "poster": "https://image.tmdb.org/t/p/w500/vJ5dpcqly5KjRhFK73WwjLAjWtu.jpg",
-      "popularity": 1.6,
+      "popularity": 1.4,
       "source": "TMDB"
     },
     {
@@ -1093,7 +1106,18 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/4jgPDvgeq24T2rVJYeu2rYmF7sK.jpg",
-      "popularity": 0.9,
+      "popularity": 0.8,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1878357",
+      "title": "『HUNTER×HUNTER』THE STAGE 4 前編",
+      "release_date": "2027-01-23",
+      "status": "upcoming",
+      "genre": [],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/wsGw6msbOlRquGU76SggoIgV9n3.jpg",
+      "popularity": 2.5,
       "source": "TMDB"
     },
     {
@@ -1108,7 +1132,7 @@
       ],
       "overview": "ある日、東南アジアのある都市で暮らすワン・ウェイ（ミャオ）の娘が、児童人身売買組織に誘拐されてしまう。ワンは決死の追跡をはじめ、立ちはだかる敵を凄まじい戦闘能力でなぎ倒し、ジャーナリストのナヴィン（タスリム）と出会う。彼もまた、同じ組織を追う中で行方不明となった妻（ヤーニン）を探していた。二人は協力して組織との戦いに向かうが、その先にはトリッキーな蹴り技を得意とする組織のリーダー・パクルン（岩永）、弓を操る冷酷な殺し屋タク（ルヒアン）、そして驚異的な戦闘スキルを誇る大男ホー（リー）が待ち受けていた──。",
       "poster": "https://image.tmdb.org/t/p/w500/aZfUsZjBRa9WSXeIlxaH6jO1Srj.jpg",
-      "popularity": 23.9,
+      "popularity": 24.8,
       "source": "TMDB"
     },
     {
@@ -1123,18 +1147,7 @@
       ],
       "overview": "舞台は1973年のチリ軍事クーデター直前のこと。CIAの局長MJ（スティーヴ・ブシェミ）の命令により、エージェントのクリス（ジョン・マルコヴィッチ）とリー（サム・ロックウェル）はチリの首都サンティアゴからイースター島へと派遣される。 島を象徴する石像に囲まれ、長年パートナーを組んできた二人がそれぞれの暗い過去や現在進行中の陰謀と格闘する中、クリスが反体制派の二人の学生（マリアナ・ディ・ジローラモ、アイリン・サラス）と築いた新たな絆が、この孤高の楽園への旅を思わぬ方向へと導いていく。CIAのエージェントに迫り来る、想像もつかない危機とユーモラスかつ謎に満ちた展開は、どんな運命を引き寄せるのかー",
       "poster": "https://image.tmdb.org/t/p/w500/ic83Sukgjq7sj0lYDqlQgLQkkiq.jpg",
-      "popularity": 18.0,
-      "source": "TMDB"
-    },
-    {
-      "id": "tmdb-1711861",
-      "title": "カイジ 人生リベンジゲーム",
-      "release_date": "2027-01-29",
-      "status": "upcoming",
-      "genre": [],
-      "overview": "カイジ 人生リベンジゲーム",
-      "poster": "https://image.tmdb.org/t/p/w500/8uAmlY27QuIb9Cp84Af4bhiMS1.jpg",
-      "popularity": 1.9,
+      "popularity": 17.3,
       "source": "TMDB"
     },
     {
@@ -1149,7 +1162,18 @@
       ],
       "overview": "海辺に佇む全寮制スクール。そこでは少⼥たちが、プロの⼈⿂になることを夢⾒て⽇々訓練に励んでいる。 ⽔中で息を⽌め、尾ひれを⾃在に操り、泳ぎと歌を磨いていく。 同じ屋根の下で眠り、夢を語り合い、笑い合う少⼥たち。彼⼥たちはそれぞれのステージネームを名乗り、厳しい訓練を通して、⾃分だけの「内なる声」を探していく。 物静かな少⼥ディープシーが、ついに⾃分だけの「誘惑の歌」を⾒つけたとき、その歌声は⼈々を狂おしいほどに魅了し始める。しかし、その美しい歌には、彼⼥⾃⾝さえ想像していなかった「破壊的な⼒」が秘められていた。 ここは、夢を叶えるための場所。少⼥たちはそう信じていた。 美しくなればなるほど、何かが壊れていくとも知らずに――。",
       "poster": "https://image.tmdb.org/t/p/w500/5EEyem9lwkegy1QKrxjZLaioCzX.jpg",
-      "popularity": 2.3,
+      "popularity": 3.4,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1711861",
+      "title": "カイジ 人生リベンジゲーム",
+      "release_date": "2027-01-29",
+      "status": "upcoming",
+      "genre": [],
+      "overview": "カイジ 人生リベンジゲーム",
+      "poster": "https://image.tmdb.org/t/p/w500/8uAmlY27QuIb9Cp84Af4bhiMS1.jpg",
+      "popularity": 2.0,
       "source": "TMDB"
     },
     {
@@ -1176,7 +1200,7 @@
       ],
       "overview": "パレスチナ系、ユダヤ系、ゾロアスター教徒という異なる背景を持つ3人のアメリカ人医師が、ガザ地区で医療と政治の板挟みとなりながら、命を救うために闘う姿を追ったドキュメンタリー。彼らは、現地の同僚や患者との約束を守るため、メディアや議会を通じて真実を明らかにしようとする。",
       "poster": "https://image.tmdb.org/t/p/w500/utB53TTi7IiVTMADKchYpu3Kn3m.jpg",
-      "popularity": 2.2,
+      "popularity": 2.3,
       "source": "TMDB"
     },
     {
@@ -1194,7 +1218,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/xsJgjfGTn9ygX7WdpJnegMeB22D.jpg",
-      "popularity": 1.0,
+      "popularity": 1.1,
       "source": "TMDB"
     },
     {
@@ -1209,7 +1233,7 @@
       ],
       "overview": "1991年に発生し、未解決のまま時効を迎えた前代未聞の「二児同時誘拐事件」。一方の児童は無事発見され、もう一方の児童は行方が掴めないまま3年が経ったある日突然、祖父母宅に姿を現す。 しかし、その3年間については固く口を閉ざし続ける…。事件から30年後、新聞記者の門田は、旧知の刑事の死をきっかけに事件の真相を追う事に。空白の3年に隠された「真実」とは―。",
       "poster": "https://image.tmdb.org/t/p/w500/s95nSQz4JPtREn9CvZELQ3wezfp.jpg",
-      "popularity": 3.2,
+      "popularity": 3.4,
       "source": "TMDB"
     },
     {
@@ -1220,7 +1244,7 @@
       "genre": [],
       "overview": "40年ぶりに社会へでた《人生の新人》太郎と、夢も目標も持てずにいる《人生の迷子》岬。驚きの事実に着想を得た“やりたいことリスト”がつなぐ友情と希望の物語",
       "poster": "https://image.tmdb.org/t/p/w500/zAUJGsVtZlAl788lEp3dmJYSdto.jpg",
-      "popularity": 2.5,
+      "popularity": 2.4,
       "source": "TMDB"
     },
     {
@@ -1237,20 +1261,6 @@
       "source": "TMDB"
     },
     {
-      "id": "tmdb-863149",
-      "title": "하트맨",
-      "release_date": "2027-02-05",
-      "status": "upcoming",
-      "genre": [
-        "ロマンス",
-        "コメディ"
-      ],
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/eBZMZKXuH0ir3pGd7wFx31IHmk8.jpg",
-      "popularity": 1.6,
-      "source": "TMDB"
-    },
-    {
       "id": "tmdb-1798422",
       "title": "認知症世界の歩き方",
       "release_date": "2027-02-05",
@@ -1264,6 +1274,20 @@
       "source": "TMDB"
     },
     {
+      "id": "tmdb-863149",
+      "title": "하트맨",
+      "release_date": "2027-02-05",
+      "status": "upcoming",
+      "genre": [
+        "ロマンス",
+        "コメディ"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/eBZMZKXuH0ir3pGd7wFx31IHmk8.jpg",
+      "popularity": 1.8,
+      "source": "TMDB"
+    },
+    {
       "id": "tmdb-1154801",
       "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 第3章",
       "release_date": "2027-02-05",
@@ -1274,7 +1298,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/niXHHjno39Znek38TgXkaLyfVPg.jpg",
-      "popularity": 1.2,
+      "popularity": 0.9,
       "source": "TMDB"
     },
     {
@@ -1287,7 +1311,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/4Yqz9Feljs6sB6uXKVsFG4ksvPH.jpg",
-      "popularity": 1.2,
+      "popularity": 1.0,
       "source": "TMDB"
     },
     {
@@ -1302,7 +1326,7 @@
       ],
       "overview": "ロンドンに住むディゴリーとポリーは、魔術研究をしているアンドリュー伯父により異世界へと飛ばされ、滅びの都チャーンの女王を目覚めさせてしまった。ロンドンまでついてきた彼女をもとの世界に戻そうと奮闘するふたりが迷い込んだのは、また別の世界。そこでは一頭のライオンが新しい国を創造しようとしていた。",
       "poster": "https://image.tmdb.org/t/p/w500/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
-      "popularity": 18.6,
+      "popularity": 18.0,
       "source": "TMDB"
     },
     {
@@ -1316,7 +1340,7 @@
       ],
       "overview": "1975年、19歳の小説家志望のトニーは、奨学金の不合格通知を受けて家を飛び出し、片思いのナンシーを追って東海岸のリゾート地へ向かう。酔いつぶれて一文無しになった彼は、海沿いのレストランで皿洗いとして働き始め、シェフや仲間たちとの出会いを通じて、料理の世界と自分自身を見つめ直す。",
       "poster": "https://image.tmdb.org/t/p/w500/9K3oAdknMn2uy3NwNmbRLQsPGJ8.jpg",
-      "popularity": 7.9,
+      "popularity": 7.4,
       "source": "TMDB"
     },
     {
@@ -1331,7 +1355,7 @@
       ],
       "overview": "私は＜本当＞を知りたい。労働の必要がなくなった近未来を舞台に、満ち足りた社会の秩序に抗いながらも、“本物”を求め続ける少女・ニケの物語。",
       "poster": "https://image.tmdb.org/t/p/w500/3Cuy9DrnZN7bgGSYdmowHGMec00.jpg",
-      "popularity": 4.0,
+      "popularity": 3.7,
       "source": "TMDB"
     },
     {
@@ -1345,7 +1369,7 @@
       ],
       "overview": "一人しか生き残れない その事実を知った時、38名の生徒たちは殺し合いを始めた 難破した宇宙船。酸素が尽きるまで残り41時間 生存率1/38の生き残りゲームが加速していく",
       "poster": "https://image.tmdb.org/t/p/w500/4FSykWbyUEj2kMcD7DbembrHCDH.jpg",
-      "popularity": 3.1,
+      "popularity": 3.0,
       "source": "TMDB"
     },
     {
@@ -1359,7 +1383,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/xvPMovU41v7jLpAFxsbRnPDPpsA.jpg",
-      "popularity": 1.8,
+      "popularity": 2.0,
       "source": "TMDB"
     },
     {
@@ -1372,7 +1396,7 @@
       ],
       "overview": "結婚生活に倦怠感を抱える下の階の夫婦ジョンア（コン・ヒョジン）とヒョンス（キム・ドンウク）は、毎晩上の階から聞こえる激しい音に悩まされていた。ある日、引っ越しの際の騒音を我慢してくれた上の階の夫婦キム先生（ハ・ジョンウ）とスギョン（イ・ハニ）に感謝の気持ちを込めて夕食を共にすることに。その席で、上の階の夫婦は下の階の夫婦に予想外の提案を持ちかける。",
       "poster": "https://image.tmdb.org/t/p/w500/7FJTNAJEC8Y41RhlLtbJ5xeFKSO.jpg",
-      "popularity": 1.1,
+      "popularity": 1.2,
       "source": "TMDB"
     },
     {
@@ -1385,7 +1409,7 @@
       ],
       "overview": "敬虔なキリスト教徒のゲオルギュー家は、父ミハイの両親の死をきっかけに、ルーマニアから母リスベットの母親の住むノルウェーの人里離れたフィヨルドに面した村にやってくる。ゲオルギュー家の長女エリアと、隣人家族の一人娘であるノーラはすぐに打ち解け、親しくなっていく。しかし周囲のコミュニティそして児童福祉局は、エリアが体にあざを負って学校に現れたとき、ミハイとリスベットによる伝統的な教育が、エリアのあざと関係があるのではないかと疑い始める。",
       "poster": "https://image.tmdb.org/t/p/w500/we14mjAU7DT8pKgO6nZrJHLYTow.jpg",
-      "popularity": 22.9,
+      "popularity": 20.8,
       "source": "TMDB"
     },
     {
@@ -1400,7 +1424,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/7Qxl9oKv3hO2o6L9H91vBhAE592.jpg",
-      "popularity": 3.4,
+      "popularity": 3.2,
       "source": "TMDB"
     },
     {
@@ -1441,7 +1465,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/7mK027tqpxMLoyzwaAVy8sy63vg.jpg",
-      "popularity": 1.9,
+      "popularity": 1.6,
       "source": "TMDB"
     },
     {
@@ -1456,7 +1480,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/3WUGuAML9rFE81jxHUzSGodF6Q.jpg",
-      "popularity": 1.9,
+      "popularity": 2.3,
       "source": "TMDB"
     },
     {
@@ -1471,7 +1495,7 @@
       ],
       "overview": "スキャンダルで消えた歌姫の再起を描く、スリリングな音楽ドラマ。",
       "poster": "https://image.tmdb.org/t/p/w500/uVcsN3yoHh7ZcJ6ecj1FJfv7dLa.jpg",
-      "popularity": 6.1,
+      "popularity": 5.9,
       "source": "TMDB"
     },
     {
@@ -1482,31 +1506,7 @@
       "genre": [],
       "overview": "黒川博行の小説『国境』が、井筒和幸監督により実写映画化",
       "poster": "https://image.tmdb.org/t/p/w500/gD3q6eF40nrDj3uhRw3JHYmt6Kd.jpg",
-      "popularity": 1.3,
-      "source": "TMDB"
-    },
-    {
-      "id": "tmdb-1453422",
-      "title": "lucky lu／ラッキー・ルー",
-      "release_date": "2027-02-26",
-      "status": "upcoming",
-      "genre": [
-        "ドラマ"
-      ],
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/rNE3tyOvNP3q2MH4bgdPFHkHCcI.jpg",
-      "popularity": 1.2,
-      "source": "TMDB"
-    },
-    {
-      "id": "tmdb-1649075",
-      "title": "映画 1リットルの涙",
-      "release_date": "2027-02-26",
-      "status": "upcoming",
-      "genre": [],
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/rnUwq9xO3GAtUZQhUEWJ7lGaHR9.jpg",
-      "popularity": 0.9,
+      "popularity": 1.1,
       "source": "TMDB"
     },
     {
@@ -1520,7 +1520,20 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/pjBIs5ESuqahnzxRJpUbQQE2nHk.jpg",
-      "popularity": 1.3,
+      "popularity": 1.6,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1453422",
+      "title": "lucky lu／ラッキー・ルー",
+      "release_date": "2027-02-26",
+      "status": "upcoming",
+      "genre": [
+        "ドラマ"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/rNE3tyOvNP3q2MH4bgdPFHkHCcI.jpg",
+      "popularity": 1.0,
       "source": "TMDB"
     },
     {
@@ -1535,7 +1548,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
-      "popularity": 2.9,
+      "popularity": 2.7,
       "source": "TMDB"
     },
     {
@@ -1546,7 +1559,7 @@
       "genre": [],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/A6ppyVzbAQpgQcAF9NiKBbsYc2d.jpg",
-      "popularity": 2.3,
+      "popularity": 2.1,
       "source": "TMDB"
     },
     {
@@ -1560,7 +1573,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/jTzTuMxWBi1gCwaQDiXGdRx1EnY.jpg",
-      "popularity": 17.8,
+      "popularity": 16.6,
       "source": "TMDB"
     },
     {
@@ -1574,8 +1587,8 @@
         "ドラマ"
       ],
       "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-      "popularity": 17.3,
+      "poster": "https://image.tmdb.org/t/p/w500/t8yTx2lyEHJg2YiPxwo2xLcTZDo.jpg",
+      "popularity": 18.8,
       "source": "TMDB"
     },
     {
@@ -1596,19 +1609,6 @@
       "source": "TMDB"
     },
     {
-      "id": "tmdb-1847501",
-      "title": "プリズム",
-      "release_date": "2027-03-05",
-      "status": "upcoming",
-      "genre": [
-        "ドラマ"
-      ],
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/j9bSIVfOYQ9iZg9HPrnsUFumyy.jpg",
-      "popularity": 2.5,
-      "source": "TMDB"
-    },
-    {
       "id": "tmdb-1633794",
       "title": "機動警察パトレイバー EZY　File 3",
       "release_date": "2027-03-05",
@@ -1620,7 +1620,20 @@
       ],
       "overview": "File 3で描かれるは、首都・東京に迫る脅威――。東京湾を干拓することで土地不足を解消しようとした「バビロンプロジェクト」は、城門の完成をもって計画は終了。時は過ぎ、東京湾から都心の地下へと場所を変え生まれた「アララギ計画」。人が搭乗し操縦するレイバーの新たな活用の場と期待され、老朽化したインフラを東京の地下を中心として改善するという大事業だが、地下という限られた空間で活躍したのはレイバーではなく、より小型なAI搭載自律型ロボットであった。そして、安らぎを冠したその計画は新たな混沌を生み出すことになる。東京各地で起きた異変の数々は地上から地下、そしてデジタル空間へも侵食し、人々を翻弄する。東京を遊び場のように跋扈する悪意に対し、特車二課の第一小隊と第二小隊は互いに協力し、その総力を持って立ち向かう！",
       "poster": "https://image.tmdb.org/t/p/w500/su5WzSwbvJMe0iqcVMhtrGLpWxM.jpg",
-      "popularity": 2.7,
+      "popularity": 2.6,
+      "source": "TMDB"
+    },
+    {
+      "id": "tmdb-1847501",
+      "title": "プリズム",
+      "release_date": "2027-03-05",
+      "status": "upcoming",
+      "genre": [
+        "ドラマ"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/j9bSIVfOYQ9iZg9HPrnsUFumyy.jpg",
+      "popularity": 2.4,
       "source": "TMDB"
     },
     {
@@ -1635,7 +1648,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/6eyMB6kIxRM3DXPpVUu06Pyzqdf.jpg",
-      "popularity": 2.1,
+      "popularity": 2.5,
       "source": "TMDB"
     },
     {
@@ -1662,7 +1675,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
-      "popularity": 89.2,
+      "popularity": 92.6,
       "source": "TMDB"
     },
     {
@@ -1675,7 +1688,7 @@
       ],
       "overview": "指先から採ったわずか数滴の血で、何百もの検査ができる。19歳で血液検査会社セラノスを創業したエリザベス・ホームズは、その約束で巨額の資金を集めた。黒いタートルネック姿で雑誌の表紙を飾り、“次世代のスティーブ・ジョブズ”と称えられた彼女は、やがて投資家を欺いた罪で有罪判決を受ける。収監まで、あと34日。長く沈黙を守ってきたホームズは、家族と暮らす自宅に、A24の撮影クルーを自ら招き入れた。",
       "poster": "https://image.tmdb.org/t/p/w500/qbst5TKz8w8oIfJLTmNgwUYPFtz.jpg",
-      "popularity": 65.3,
+      "popularity": 64.4,
       "source": "TMDB"
     },
     {
@@ -1690,7 +1703,7 @@
       ],
       "overview": "南北国境の非武装地帯（DMZ）にほど近い海辺の静かな村「ホポ港」。無残に傷つけられた牛の死骸が発見され、虎の出没が噂される。警察署長ボムソクと猟師ソンギが調査に乗り出すが、不可解な異変が次々と発生。やがて外部との通信は途絶え、人々は恐怖と混乱に陥っていく。気づけば、村は壊滅していた。これは災厄か、それとも人類が触れてはならなかった領域なのか。小さな村で始まった異変は猛烈な勢いで暴走し、世界、そして宇宙の秩序さえも揺るがしていく。",
       "poster": "https://image.tmdb.org/t/p/w500/lsXPOJ8f6EIgMZItWsvUhtEcjpW.jpg",
-      "popularity": 46.3,
+      "popularity": 45.3,
       "source": "TMDB"
     },
     {
@@ -1704,7 +1717,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "popularity": 20.4,
+      "popularity": 18.2,
       "source": "TMDB"
     },
     {
@@ -1731,7 +1744,7 @@
       ],
       "overview": "美しい“水の都”に暮らす一匹の猫の物語。まったく新しいビジュアルで描く、感動のファンタジー・アドベンチャー。",
       "poster": "https://image.tmdb.org/t/p/w500/uJ0iN3egvk1VvTaKWbzKT3RZI3c.jpg",
-      "popularity": 9.3,
+      "popularity": 8.9,
       "source": "TMDB"
     },
     {
@@ -1761,7 +1774,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/vdUTq2BG2l8K1vSloVlAVXUtupQ.jpg",
-      "popularity": 1.4,
+      "popularity": 1.3,
       "source": "TMDB"
     },
     {
@@ -1777,7 +1790,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/t58awGW0ZN37GXbVi645O7QHjp.jpg",
-      "popularity": 1.2,
+      "popularity": 1.1,
       "source": "TMDB"
     },
     {
@@ -1790,7 +1803,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/yeislnXKENHodo9K06UXsOUJgJs.jpg",
-      "popularity": 3.3,
+      "popularity": 2.9,
       "source": "TMDB"
     },
     {
@@ -1806,7 +1819,7 @@
       ],
       "overview": "チームソニックが 過去・現在・未来を駆け巡る史上最大のバトルへ",
       "poster": "https://image.tmdb.org/t/p/w500/1WvtQ9Rau8NvNgXDpOC798WKL4i.jpg",
-      "popularity": 27.4,
+      "popularity": 25.0,
       "source": "TMDB"
     },
     {
@@ -1820,7 +1833,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
-      "popularity": 7.5,
+      "popularity": 6.7,
       "source": "TMDB"
     },
     {
@@ -1833,7 +1846,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/aNskHMRZoBtEHN9PfvQiEdLQtgA.jpg",
-      "popularity": 1.4,
+      "popularity": 1.1,
       "source": "TMDB"
     },
     {
@@ -1847,7 +1860,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
-      "popularity": 4.7,
+      "popularity": 4.5,
       "source": "TMDB"
     },
     {
@@ -1861,7 +1874,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
-      "popularity": 16.2,
+      "popularity": 15.3,
       "source": "TMDB"
     },
     {
@@ -1877,7 +1890,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/ny5VyHOKKSQtATAbywhIMhps3Lg.jpg",
-      "popularity": 7.1,
+      "popularity": 7.4,
       "source": "TMDB"
     },
     {
@@ -1891,7 +1904,7 @@
       ],
       "overview": "2027年春、2作連続　日本公開。 ドラマではゼンケツメンバーと謎の神「ヒルコ」との戦いや、興玉と小夢の悠久の時を超えた絆が描かれてきましたが、映画はドラマのその後を紡ぎ、神々のみならず人間界の最大の危機に迫ります！ 1作目は、ドラマ最終回から2年後が舞台。重要な神々を失い、世界は未だ不安定な状況にある中、各地で謎に満ちた立てこもり事件が発生！別々の道を歩み始めた興玉と小夢が、新たな事件をきっかけに再び運命を交錯させます。数々の困難を前に、二人の絆が試されることに。 そして2作目は、謎の組織によるテロ行為が発生！ 神々が宿る古の都・京都を舞台に一大事件が巻き起こり、やがて人間の世界と神々の世界の調和も崩れ始め…。興玉や小夢らゼンケツメンバーのみならず、京都メンバーをも巻き込んだ、かつてないスケールのスペクタクルで不可解な超常現象が勃発！ そして、最高神・アマテラスオオミカミが登場！神々のみならず、人間界の最大の危機に迫ります!!",
       "poster": "https://image.tmdb.org/t/p/w500/uT2na49HN4A6IZZTb9kPHG743Pt.jpg",
-      "popularity": 3.6,
+      "popularity": 3.8,
       "source": "TMDB"
     },
     {
@@ -1906,7 +1919,7 @@
       ],
       "overview": "太陽と海の楽園、沖縄。人で賑わうきらびやかな夜の新国際通りに、沖縄県警の破天荒で自由な無法者刑事・反町（赤楚衛二）と、東京から出向してきたクールな頭脳派シティボーイ刑事・赤堀（中川大志）が現れる。とある事件で内偵中の二人はバーの店内で突然暴れ出した外国人男性を取り押さえ、噂のあるものを押収。事件は解決したかに思われた。だがそれは、沖縄に隠された巨大な陰謀の始まりにすぎなかった――",
       "poster": "https://image.tmdb.org/t/p/w500/zqfGnUPU3D0pDIYM2JMPamIunzQ.jpg",
-      "popularity": 1.9,
+      "popularity": 2.0,
       "source": "TMDB"
     },
     {
@@ -1921,7 +1934,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
-      "popularity": 5.3,
+      "popularity": 5.7,
       "source": "TMDB"
     },
     {
@@ -1937,7 +1950,7 @@
       ],
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/jxrLc5uCK3s7qlb4aJU4aNTOJZR.jpg",
-      "popularity": 1.9,
+      "popularity": 1.7,
       "source": "TMDB"
     },
     {
@@ -1948,7 +1961,7 @@
       "genre": [],
       "overview": "",
       "poster": "",
-      "popularity": 1.8,
+      "popularity": 1.9,
       "source": "TMDB"
     },
     {

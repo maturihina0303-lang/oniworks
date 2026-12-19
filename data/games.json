@@ -1,6 +1,6 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "items": [
     {
       "id": "fami-60000",
@@ -3207,6 +3207,18 @@
       "source": "ファミ通"
     },
     {
+      "id": "fami-35549",
+      "title": "Witchfire （Steam版）",
+      "release_date": "2027-02-16",
+      "platforms": [
+        "PC"
+      ],
+      "genre": [],
+      "price": "4091円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
       "id": "fami-62008",
       "title": "ペルソナ4 リバイバル （ダウンロード版）",
       "release_date": "2027-02-18",
@@ -3395,6 +3407,30 @@
       ],
       "genre": [],
       "price": "6980円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72826",
+      "title": "CLUTCH （PS Store ダウンロード版）",
+      "release_date": "2027-03-08",
+      "platforms": [
+        "PS5"
+      ],
+      "genre": [],
+      "price": "8200円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72825",
+      "title": "CLUTCH （Steam版）",
+      "release_date": "2027-03-09",
+      "platforms": [
+        "PC"
+      ],
+      "genre": [],
+      "price": "9073円[税抜]",
       "image": "",
       "source": "ファミ通"
     },
