@@ -1,139 +1,7 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "items": [
-    {
-      "id": "fami-60000",
-      "title": "Afterlove EP",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "3600円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/153729/QHiH7eKu?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-69439",
-      "title": "BLACK WOLVES SAGA-Weiβ und Schwarz- for Nintendo Switch",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "7000円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/151653/1Nug8XzK?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-70966",
-      "title": "制服カノジョ3",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "7980円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/153596/8oqb3nd9?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-70968",
-      "title": "制服カノジョ1・2・3セット",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "23980円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/153606/OhA5cIRS?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-71701",
-      "title": "学校であった怖い話と晦‐つきこもり",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "5980円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/154464/yl525dAJ?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-71702",
-      "title": "学校であった怖い話 （ニンテンドーeショップ ダウンロード版）",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "2700円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-71703",
-      "title": "晦-つきこもり （ニンテンドーeショップ ダウンロード版）",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "2700円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72161",
-      "title": "東方紅魔郷：New Classic　～ the Embodiment of Scarlet Devil. （PS Store ダウンロード版）",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "1809円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72222",
-      "title": "三國志14 with パワーアップキット Complete Edition",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "8800円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155185/VVB86?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72568",
-      "title": "トルネコの大冒険 不思議のダンジョン ちょっとステキなリマスター （ニンテンドーeショップ ダウンロード版）",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "Switch2"
-      ],
-      "genre": [],
-      "price": "3200円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72589",
-      "title": "めっちゃカメレオン （ニンテンドーeショップ ダウンロード版）",
-      "release_date": "2026-09-10",
-      "platforms": [
-        "Switch2"
-      ],
-      "genre": [],
-      "price": "718円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
     {
       "id": "fami-72668",
       "title": "The Alighieri Circle: Dante's Bloodline （Steam版）",
@@ -2427,6 +2295,18 @@
       "source": "ファミ通"
     },
     {
+      "id": "fami-72589",
+      "title": "めっちゃカメレオン",
+      "release_date": "2026-12-17",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "3000円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156252/tPXuCpdL?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
       "id": "fami-72624",
       "title": "バニーガーデン トリロジーセット",
       "release_date": "2026-12-17",
@@ -2532,6 +2412,18 @@
       "genre": [],
       "price": "6000円[税抜]",
       "image": "https://image.kagali.kgl-systems.io/item/156186/2ZsAec6A?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-70966",
+      "title": "制服カノジョ3 めいか熱愛BOX 3点セット",
+      "release_date": "2026-12-24",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "22580円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156277/4JNsAZgl?w=200&h=200&func=bound&q=80",
       "source": "ファミ通"
     },
     {
@@ -3207,18 +3099,6 @@
       "source": "ファミ通"
     },
     {
-      "id": "fami-35549",
-      "title": "Witchfire （Steam版）",
-      "release_date": "2027-02-16",
-      "platforms": [
-        "PC"
-      ],
-      "genre": [],
-      "price": "4091円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
       "id": "fami-62008",
       "title": "ペルソナ4 リバイバル （ダウンロード版）",
       "release_date": "2027-02-18",
@@ -3407,30 +3287,6 @@
       ],
       "genre": [],
       "price": "6980円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72826",
-      "title": "CLUTCH （PS Store ダウンロード版）",
-      "release_date": "2027-03-08",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "8200円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72825",
-      "title": "CLUTCH （Steam版）",
-      "release_date": "2027-03-09",
-      "platforms": [
-        "PC"
-      ],
-      "genre": [],
-      "price": "9073円[税抜]",
       "image": "",
       "source": "ファミ通"
     },
