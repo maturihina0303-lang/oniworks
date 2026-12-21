@@ -1,19 +1,7 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "items": [
-    {
-      "id": "fami-72668",
-      "title": "The Alighieri Circle: Dante's Bloodline （Steam版）",
-      "release_date": "2026-09-11",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "3200円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
     {
       "id": "fami-44182",
       "title": "Marvel's Wolverine",
@@ -3287,6 +3275,30 @@
       ],
       "genre": [],
       "price": "6980円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72826",
+      "title": "CLUTCH （PS Store ダウンロード版）",
+      "release_date": "2027-03-08",
+      "platforms": [
+        "PS5"
+      ],
+      "genre": [],
+      "price": "8200円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72825",
+      "title": "CLUTCH （Steam版）",
+      "release_date": "2027-03-09",
+      "platforms": [
+        "PC"
+      ],
+      "genre": [],
+      "price": "9073円[税抜]",
       "image": "",
       "source": "ファミ通"
     },
