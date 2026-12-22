@@ -1,6 +1,6 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "items": [
     {
       "id": "fami-44182",
@@ -3084,6 +3084,18 @@
       "genre": [],
       "price": "4500円[税抜]",
       "image": "https://image.kagali.kgl-systems.io/item/155908/JnQr9BY?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-35549",
+      "title": "Witchfire （Steam版）",
+      "release_date": "2027-02-16",
+      "platforms": [
+        "PC"
+      ],
+      "genre": [],
+      "price": "4091円[税抜]",
+      "image": "",
       "source": "ファミ通"
     },
     {
