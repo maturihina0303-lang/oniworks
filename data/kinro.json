@@ -1,6 +1,6 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "items": [
     {
       "id": "kinro-20261225",
@@ -32,6 +32,30 @@
       "title": "カイジ 人生逆転ゲーム",
       "note": "金曜ロードショー",
       "image": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/92df6d2cc70ddc9caa5de9a1782a8c32748c2200.jpg",
+      "source": "kinro.ntv.co.jp"
+    },
+    {
+      "id": "kinro-20270129",
+      "air_date": "2027-01-29",
+      "title": "ハリー・ポッターと賢者の石",
+      "note": "金曜ロードショー",
+      "image": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/cb282b683286971c5121587f23dbdd487303ea9e.jpg",
+      "source": "kinro.ntv.co.jp"
+    },
+    {
+      "id": "kinro-20270205",
+      "air_date": "2027-02-05",
+      "title": "ハリー・ポッターと秘密の部屋",
+      "note": "金曜ロードショー",
+      "image": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/9a858b27c68e8a3d11436de1921c96bbd32e4516.jpg",
+      "source": "kinro.ntv.co.jp"
+    },
+    {
+      "id": "kinro-20270212",
+      "air_date": "2027-02-12",
+      "title": "ハリー・ポッターとアズカバンの囚人",
+      "note": "金曜ロードショー",
+      "image": "https://dtg3yjoeemd2c.cloudfront.net/cms/lineup/a1b0bc3ebff404dec8317117aba70100f13a6ed8.jpg",
       "source": "kinro.ntv.co.jp"
     }
   ]
