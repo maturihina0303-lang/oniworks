@@ -1,19 +1,7 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "items": [
-    {
-      "id": "fami-72362",
-      "title": "ツーポイントホスピタル：ハートフルコレクション （ニンテンドーeショップ ダウンロード版）",
-      "release_date": "2026-09-16",
-      "platforms": [
-        "Switch2"
-      ],
-      "genre": [],
-      "price": "4444円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
     {
       "id": "fami-68207",
       "title": "Battle of Rebels",
@@ -1368,6 +1356,18 @@
       "genre": [],
       "price": "7256円[税抜]",
       "image": "https://image.kagali.kgl-systems.io/item/155006/F6NFMelq?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72362",
+      "title": "ツーポイントホスピタル：ハートフルコレクション",
+      "release_date": "2026-11-06",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "4444円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/155478/J08Z3eGW?w=200&h=200&func=bound&q=80",
       "source": "ファミ通"
     },
     {
