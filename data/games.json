@@ -1,211 +1,7 @@
 {
   "_note": "自動生成",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "items": [
-    {
-      "id": "fami-72528",
-      "title": "Dune： Awakening （ダウンロード版）",
-      "release_date": "2026-09-22",
-      "platforms": [
-        "XSX"
-      ],
-      "genre": [],
-      "price": "5318円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-48578",
-      "title": "SILENT HILL： Townfall",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "6799円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/127648/NB9Opa5i?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-69255",
-      "title": "CONTROL Resonant （PS Store ダウンロード版）",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "7199円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-69463",
-      "title": "GOBBLE（ガブル）",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "7200円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/151678/vtCjyDLX?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-71712",
-      "title": "ドラゴンクエストXI　過ぎ去りし時を求めて S",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "Switch2"
-      ],
-      "genre": [],
-      "price": "4980円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/154486/IVipmF5v?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72196",
-      "title": "ダービースタリオン2",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "Switch2"
-      ],
-      "genre": [],
-      "price": "9073円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155113/GcIKvyQ3?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72224",
-      "title": "ケムコRPGセレクション Vol.8",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "3891円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155190/pkXCcAf4?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72225",
-      "title": "ケムコRPGセレクション Vol.15",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "4527円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155191/udWF5eKw?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72256",
-      "title": "ヘル・イズ・アス スタンダードエディション （ニンテンドーeショップ ダウンロード版）",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "Switch2"
-      ],
-      "genre": [],
-      "price": "4364円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72257",
-      "title": "SHINOBI 復讐の斬撃",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "Switch2"
-      ],
-      "genre": [],
-      "price": "3000円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155270/KQlqcmkr?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72258",
-      "title": "神貌のクリファ",
-      "release_date": "2026-09-24",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "3200円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155273/JKEAhyv?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72457",
-      "title": "EA SPORTS FC 27",
-      "release_date": "2026-09-25",
-      "platforms": [
-        "Switch2"
-      ],
-      "genre": [],
-      "price": "7818円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155601/rIxSFiMP?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-70123",
-      "title": "HADES II （ニンテンドーeショップ ダウンロード版）",
-      "release_date": "2026-09-26",
-      "platforms": [
-        "Switch"
-      ],
-      "genre": [],
-      "price": "3618円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-69237",
-      "title": "ACE COMBAT 8: WINGS OF THEVE コレクターズ BOX",
-      "release_date": "2026-09-29",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "14300円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/154925/EYUQzUTR?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72298",
-      "title": "Minecraft Dungeons II （ダウンロード版）",
-      "release_date": "2026-09-29",
-      "platforms": [
-        "XSX"
-      ],
-      "genre": [],
-      "price": "4300円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72560",
-      "title": "Way of the Hunter 2（ウェイ オブ ザ ハンター2） （ダウンロード版）",
-      "release_date": "2026-09-29",
-      "platforms": [
-        "XSX"
-      ],
-      "genre": [],
-      "price": "4727円[税抜]",
-      "image": "",
-      "source": "ファミ通"
-    },
-    {
-      "id": "fami-72295",
-      "title": "Minecraft Dungeons II",
-      "release_date": "2026-09-30",
-      "platforms": [
-        "PS5"
-      ],
-      "genre": [],
-      "price": "4300円[税抜]",
-      "image": "https://image.kagali.kgl-systems.io/item/155331/iFrLy4ZB?w=200&h=200&func=bound&q=80",
-      "source": "ファミ通"
-    },
     {
       "id": "fami-57849",
       "title": "Ghost of Yotei（ゴースト・オブ・ヨウテイ） Complete Edition",
@@ -552,6 +348,18 @@
       "genre": [],
       "price": "5100円[税抜]",
       "image": "https://image.kagali.kgl-systems.io/item/155997/WQkkyGg?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-69255",
+      "title": "CONTROL Resonant",
+      "release_date": "2026-10-15",
+      "platforms": [
+        "PS5"
+      ],
+      "genre": [],
+      "price": "7200円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/155192/eZNFgw?w=200&h=200&func=bound&q=80",
       "source": "ファミ通"
     },
     {
@@ -3263,6 +3071,78 @@
       ],
       "genre": [],
       "price": "10800円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72828",
+      "title": "スパイロ 遥かなる世界へ （PS Store ダウンロード版）",
+      "release_date": "2027-04-02",
+      "platforms": [
+        "PS5"
+      ],
+      "genre": [],
+      "price": "6545円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72128",
+      "title": "ファイナルファンタジーVII リベレーション",
+      "release_date": "2027-04-08",
+      "platforms": [
+        "Switch2"
+      ],
+      "genre": [],
+      "price": "9000円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/154942/jPXNzPwU?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72564",
+      "title": "FINAL FANTASY VII Remake Series Trilogy Edition （Steam版）",
+      "release_date": "2027-04-08",
+      "platforms": [
+        "PC"
+      ],
+      "genre": [],
+      "price": "13400円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72794",
+      "title": "ぎゃる☆がん すいっちこれくしょん",
+      "release_date": "2027-04-08",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": [],
+      "price": "5400円[税抜]",
+      "image": "https://image.kagali.kgl-systems.io/item/156368/QJLEXn6E?w=200&h=200&func=bound&q=80",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72831",
+      "title": "EXODUS （PS Store ダウンロード版）",
+      "release_date": "2027-04-08",
+      "platforms": [
+        "PS5"
+      ],
+      "genre": [],
+      "price": "8100円[税抜]",
+      "image": "",
+      "source": "ファミ通"
+    },
+    {
+      "id": "fami-72563",
+      "title": "FINAL FANTASY VII Remake Series Trilogy Edition （PS Store ダウンロード版）",
+      "release_date": "2027-04-10",
+      "platforms": [
+        "PS5"
+      ],
+      "genre": [],
+      "price": "13400円[税抜]",
       "image": "",
       "source": "ファミ通"
     }
